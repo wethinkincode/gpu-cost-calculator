@@ -1,11 +1,11 @@
 # GPU Cloud Cost & Value Calculator ⚡
 
-[![Live Web Tool](https://img.shields.io/badge/Live_Tool-345.ai%2Fcalc-00f2fe?style=for-the-badge&logo=google-chrome&logoColor=white)](https://345.ai/calc.html)
+[![Live Web Tool](https://img.shields.io/badge/Live_Tool-345.ai%2Fcalc-00f2fe?style=for-the-badge&logo=google-chrome&logoColor=white)](https://345.ai/calc)
 [![AI Directory Hub](https://img.shields.io/badge/Hub-345.ai-7c3aed?style=for-the-badge)](https://345.ai/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Zero_Deps-100%25_Vanilla_JS-orange?style=for-the-badge)](index.html)
 
-An open-source, interactive web calculator and benchmark index comparing on-demand cloud GPU prices (RunPod vs. AWS vs. Hyperscalers) for AI inference and fine-tuning workloads (FLUX.1, SDXL, LLaMA 3, Qwen 2.5).
+An open-source, interactive web calculator and benchmark index comparing on-demand cloud GPU prices (RunPod vs. Vast.ai vs. AWS) for AI inference and fine-tuning workloads (FLUX.1, SDXL, LLaMA 3, Qwen 2.5).
 
 Built with zero external dependencies, 100% Vanilla HTML/CSS/JavaScript, and sub-0.5s load times.
 
@@ -13,11 +13,11 @@ Built with zero external dependencies, 100% Vanilla HTML/CSS/JavaScript, and sub
 
 ## 🚀 Live Demo
 
-- **English (Global)**: [https://345.ai/calc.html](https://345.ai/calc.html)
-- **简体中文**: [https://345.ai/calc-cn.html](https://345.ai/calc-cn.html)
-- **日本語 (Japan)**: [https://345.ai/calc-jp.html](https://345.ai/calc-jp.html)
-- **한국어 (Korea)**: [https://345.ai/calc-kr.html](https://345.ai/calc-kr.html)
-- **العربية (Arabic)**: [https://345.ai/calc-ar.html](https://345.ai/calc-ar.html)
+- **English (Global)**: [https://345.ai/calc](https://345.ai/calc)
+- **简体中文**: [https://345.ai/calc-cn](https://345.ai/calc-cn)
+- **日本語 (Japan)**: [https://345.ai/calc-jp](https://345.ai/calc-jp)
+- **한국어 (Korea)**: [https://345.ai/calc-kr](https://345.ai/calc-kr)
+- **العربية (Arabic)**: [https://345.ai/calc-ar](https://345.ai/calc-ar)
 
 ---
 
